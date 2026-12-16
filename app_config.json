@@ -9,9 +9,9 @@
   },
   "features": {
     "update_check":     { "enabled": true },
-    "check_game":       {"enabled": false},
-    "library_verdicts": { "enabled": false },
-    "history":          { "enabled": false },
+    "check_game":       {"enabled": false, "reason": "Back soon, we're fixing a bug." },
+    "library_verdicts": { "enabled": false, "reason": "Back soon, we're fixing a bug." },
+    "history":          { "enabled": false, "reason": "Back soon, we're fixing a bug." },
     "storage_check":    { "enabled": true },
     "steam_link":       { "enabled": false }
   }
