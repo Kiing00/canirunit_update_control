@@ -1,0 +1,10 @@
+{
+  "announcement": "",
+  "features": {
+    "update_check":     { "enabled": true },
+    "library_verdicts": { "enabled": true },
+    "history":          { "enabled": true },
+    "storage_check":    { "enabled": true },
+    "steam_link":       { "enabled": true }
+  }
+}
