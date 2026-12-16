@@ -1,5 +1,12 @@
 {
-  "announcement": "",
+  "announcement": {
+    "id": "welcome-1",
+    "message": "Welcome to CanIrunIt! Check the Library to see which of your games run well.",
+    "severity": "info",
+    "url": "",
+    "linkText": "",
+    "until": ""
+  },
   "features": {
     "update_check":     { "enabled": true },
     "library_verdicts": { "enabled": true },
