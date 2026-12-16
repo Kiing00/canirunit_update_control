@@ -9,7 +9,7 @@
   },
   "features": {
     "update_check":     { "enabled": true },
-    "library_verdicts": { "enabled": true },
+    "library_verdicts": { "enabled": false },
     "history":          { "enabled": false },
     "storage_check":    { "enabled": true },
     "steam_link":       { "enabled": true }
