@@ -9,6 +9,9 @@
   },
   "features": {
     "update_check":     { "enabled": true },
+    "check_game": {
+      "enabled": true
+    },
     "library_verdicts": { "enabled": false },
     "history":          { "enabled": false },
     "storage_check":    { "enabled": true },
