@@ -7,11 +7,13 @@
     "linkText": "",
     "until": ""
   },
-
-  
   "features": {
+    "nav_check_game":   { "enabled": true },
+    "nav_library":      { "enabled": true },
+    "nav_history":      { "enabled": true },
+    "nav_about":        { "enabled": true },
+    "check_game":       { "enabled": true },
     "update_check":     { "enabled": true },
-    "check_game":       {"enabled":  true },
     "library_verdicts": { "enabled": true },
     "history":          { "enabled": true },
     "storage_check":    { "enabled": true },
