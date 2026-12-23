@@ -15,7 +15,7 @@
     "check_game":       { "enabled": true },
     "update_check":     { "enabled": true },
     "library_verdicts": { "enabled": true },
-    "history":          { "enabled": true },
+    "history":          { "enabled": false },
     "storage_check":    { "enabled": true },
     "steam_link":       { "enabled": true }
   }
