@@ -1,11 +1,11 @@
 {
   "announcement": {
-    "id": "welcome-1",
-    "message": "Welcome to CanIrunIt! Check the Library to see which of your games run well.",
-    "severity": "info",
-    "url": "",
-    "linkText": "",
-    "until": ""
+    "id": "update-2026-12",
+    "message": "New in CanIrunIt: redesigned Library cards with one-click Play, a History page, and automatic Epic, GOG and Riot game detection. Update to the latest version to get them.",
+    "severity": "success",
+    "url": "https://github.com/Kiing00/canirunit_update_control/releases",
+    "linkText": "See what's new",
+    "until": "2027-01-31"
   },
   "features": {
     "nav_check_game":   { "enabled": true },
